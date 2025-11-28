@@ -1,20 +1,50 @@
 # AJTBD Plugin for Claude Code
 
-Плагин с полной методологией **Advanced Jobs To Be Done** от Ивана Замесина и Анны Шундеевой для анализа продуктов, поиска сегментов и генерации лендингов.
+> Complete **Advanced Jobs To Be Done** methodology plugin for product analysis, market segmentation, and landing page generation.
+
+Плагин с полной методологией **Advanced Jobs To Be Done** от Ивана Замесина и Анны Шундеевой для Claude Code. Анализируйте риски, находите привлекательные сегменты, стройте графы работ клиентов и генерируйте лендинги на основе проверенных фреймворков.
+
+## Возможности
+
+- 🎯 **5 slash-команд** для быстрого анализа (RAT, сегментация B2B/B2C, граф работ, лендинги)
+- 🤖 **Автономный агент** с доступом к полной книге AJTBD для глубоких исследований
+- 📚 **Skill методологии** для автоматической активации AJTBD-контекста
+- 📖 **Полная книга** Advanced JTBD (5 частей, ~1500 строк теории)
 
 ## Установка
 
+### Из GitHub (рекомендуется)
+
 ```bash
-# 1. Добавить marketplace
-/plugin marketplace add /Users/ilya/cc_ajtbd/ajtbd-marketplace
+# Добавить marketplace из GitHub
+/plugin marketplace add izmailovilya/cc_ajtbd
 
-# 2. Установить плагин
-/plugin install ajtbd@ajtbd-marketplace
+# Установить плагин
+/plugin install ajtbd@izmailovilya
 
-# 3. Перезапустить Claude Code (выйти и запустить снова)
+# Перезапустить Claude Code
 
-# 4. Проверить что команды доступны
+# Проверить доступность команд
 /help
+```
+
+### Из локальной копии
+
+```bash
+# 1. Клонировать репозиторий
+git clone https://github.com/izmailovilya/cc_ajtbd.git
+
+# 2. Добавить marketplace
+/plugin marketplace add /path/to/cc_ajtbd
+
+# 3. Установить плагин
+/plugin install ajtbd@izmailovilya
+
+# Пример для домашней директории:
+cd ~
+git clone https://github.com/izmailovilya/cc_ajtbd.git
+/plugin marketplace add ~/cc_ajtbd
+/plugin install ajtbd@izmailovilya
 ```
 
 ## Что внутри

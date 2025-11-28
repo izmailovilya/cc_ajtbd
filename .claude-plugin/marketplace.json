@@ -1,13 +1,13 @@
 {
-  "name": "ajtbd-marketplace",
+  "name": "izmailovilya",
   "owner": {
-    "name": "AJTBD Team"
+    "name": "Ilya Izmailov"
   },
   "description": "Advanced Jobs To Be Done methodology plugins and tools",
   "plugins": [
     {
       "name": "ajtbd",
-      "source": "./ajtbd-plugin",
+      "source": "./ajtbd",
       "description": "Complete AJTBD framework with risk analysis, segment discovery, jobs mapping, and landing page generation"
     }
   ]
