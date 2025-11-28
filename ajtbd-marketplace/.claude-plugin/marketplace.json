@@ -1,0 +1,14 @@
+{
+  "name": "ajtbd-marketplace",
+  "owner": {
+    "name": "AJTBD Team"
+  },
+  "description": "Advanced Jobs To Be Done methodology plugins and tools",
+  "plugins": [
+    {
+      "name": "ajtbd",
+      "source": "./ajtbd-plugin",
+      "description": "Complete AJTBD framework with risk analysis, segment discovery, jobs mapping, and landing page generation"
+    }
+  ]
+}
